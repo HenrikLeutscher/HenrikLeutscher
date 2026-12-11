@@ -46,7 +46,7 @@ I'm a front-end developer with a higher vocational education degree in Front-End
 - Prettier
 - Husky
 - Postman
-- Playwirhgt (end-to-end testing)
+- Playwright (end-to-end testing)
 - Vite
 - Vitest
 
@@ -54,7 +54,7 @@ I'm a front-end developer with a higher vocational education degree in Front-End
 - REST APIs
 - JWT Authentication
 - Swagger / OpenAPI
-- Enviornment Configurations (dotenv)
+- Eenvironment Configurations (dotenv)
 - CORS
 - API Testing and Integration
 
@@ -72,29 +72,6 @@ I'm a front-end developer with a higher vocational education degree in Front-End
 - Photography (Automotive Specifically)
 - Lightroom
 - Video Editing (Premiere Pro, Capcut)
-
-
-🌱 I’m currently expanding my frontend knowledge and strenghtening my JavaScript fundamentals through Scrimba.
-
-### Completed
-- ✅ Learn JavaScript
-- ✅ Intro to Vite
-- ✅ Learn Bootstrap
-
-### In Progress:
-- Advanced JavaScript
-
-- The Frontend Developer Path
-- The Backend Developer Path
-
-### Up Next:
-- Learn React
-- Advanced React
-- Node.js / Backend Development
-- SQL & Databases
-- Learn Python
-
-- + more
 
 📫 Connect with me on LinkedIn
 
