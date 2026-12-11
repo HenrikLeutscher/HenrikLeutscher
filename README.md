@@ -1,7 +1,7 @@
 ## Hello, I'm Henrik 👋
 📍From: Norway Stavanger 🇳🇴
 
-📚[Portfolio](https://henrikleutscher.github.io/POR1-FED1-HenrikLeutscher/)
+📚[Portfolio](https://por2-henrikleutscher.netlify.app/)
 
 I am a tech enthusiast, everything from Front-End Development, taking photos, editing videos / photos and game development is something I love.
 I'm a front-end developer with a higher vocational education degree in Front-End Development from Noroff School of Technology and Media.
